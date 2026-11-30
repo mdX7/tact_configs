@@ -1,0 +1,25 @@
+# Build Configuration
+
+root = 00000000000000000000000000000000
+install = 6ff2a07d53eaa1c1041ee3e89f7964ba 5abb3788b3e810e1cacc894e2cc8dd73
+install-size = 6016 5525
+download = 09cfe4a4f2f76fdbba2c9a217899add7 a20eef3bf195f275c55ab6ee852b135e
+download-size = 42965287 36398482
+size = ffdf357c818f2b87d36045bdf719f748 2950aeaa19be9d660c0d61bcd098d016
+size-size = 28234433 23190428
+encoding = e40d787d7f6f8d155229c04f6a2e23ad f21073baa7fead0cbd3d293582741bf6
+encoding-size = 108183130 105307505
+patch-index = db4543dc29ab5ee02ba835c05dca7514 2c19b5c506b7e4b5ce195a65d382a78d
+patch-index-size = 14386986 8056181
+build-product = Fenris
+build-name = 74415_Win64Client_3_3_0
+build-playbuild-installer = ngdptool_casc2
+build-uid = fenris
+build-timestamp = 11-16-2026 13:26
+build-creator = rclaudy@blizzard.com
+build-comments = [24601158-24601216]3_3_0 - Season 16 - RC4
+build-branch = 3_3_0
+build-type = BGDL
+client-version = 3.13.1
+feature-placeholder = true
+
