@@ -1,0 +1,12 @@
+# Build Configuration
+
+root = 12f7c6a8ac961bc6db7c991a61edb4c5
+build-version = 30
+build-name = 12f7c6a8ac961bc6db7c991a61edb4c5-5278
+build-num = 5278
+build-branch = main
+build-product = Catalogs
+build-uid = catalogs
+build-signature-file = f2119845b26bd5d605d71c7ddd9ca28d
+feature-placeholder = true
+
