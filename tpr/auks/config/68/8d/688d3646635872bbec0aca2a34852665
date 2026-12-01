@@ -1,0 +1,19 @@
+# Build Configuration
+
+root = 0bc6b6f642f4b8429f1a559d47d9e761
+install = ee9db17cbbbfc70c4485ab56c28af63d 0bcfa3f472efc81af92d84111cea6400
+install-size = 2314330 2190753
+download = 56fc925d45c243506e3b01289ac68d2b 5905d0b6a5a7dab76899fd021cf24585
+download-size = 860111 740537
+size = 017554ef25fb4e9e47f69a5d6c286032 322f5a9131da38d0db80f84636d3c552
+size-size = 558129 472664
+encoding = f665ff22d59ee6d71a2e15dd4ae3d494 08c45bb5627b932ea3477da8e8c97b99
+encoding-size = 2644746 2249226
+patch-index = a6cfd8d1403d68fab77922558852161f 8c7ca955b078066d2614824114a25681
+patch-index-size = 55690 34276
+build-name = release_30137993_cod26_season1_5_signed_bnet_r_ship_ebgdl
+build-product = auks
+build-type = BGDL
+client-version = containerless
+feature-placeholder = true
+
