@@ -1,0 +1,18 @@
+# Build Configuration
+
+root = 0bc6b6f642f4b8429f1a559d47d9e761
+install = 6f575f30864f4dc74c1396b017a164eb e5b4a538f8192240103a672580a912cb
+install-size = 2349851 2224050
+download = 22b47e8c96f3647b01c990ff1919ba5e 36b3da4401639c66a268f469673f91b6
+download-size = 864892 744713
+size = ca82f94086c08b1acb7a665f7a093b17 c468cc69007654886e58c397c0647e1f
+size-size = 561227 475372
+encoding = 4e47819c595a6bc5cdeedf4cccb9a2b3 4d7da4c6afbc5f31426675f6b72b5de4
+encoding-size = 2163255 2163412
+patch-index = 09a2805545a11a9e4731a43fd90dec34 f8fc98d67fd372b7d45ea468e39b7322
+patch-index-size = 50565 32380
+build-name = release_30137993_cod26_season1_5_signed_bnet_r_esp_ship
+build-product = auksesp
+client-version = containerless
+feature-placeholder = true
+
