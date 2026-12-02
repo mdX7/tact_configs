@@ -1,0 +1,19 @@
+# Build Configuration
+
+root = 0bc6b6f642f4b8429f1a559d47d9e761
+install = 6f575f30864f4dc74c1396b017a164eb e5b4a538f8192240103a672580a912cb
+install-size = 2349851 2224050
+download = 22b47e8c96f3647b01c990ff1919ba5e 36b3da4401639c66a268f469673f91b6
+download-size = 864892 744713
+size = ca82f94086c08b1acb7a665f7a093b17 c468cc69007654886e58c397c0647e1f
+size-size = 561227 475372
+encoding = e24313a1c5a70a5c6106d9c4639e2912 f7b0d41f138fcbeb2aaddf1a8689281d
+encoding-size = 2163255 2163412
+patch-index = df163d50369062751620df6b9dc67468 2374c38c534e3cf8038dfdfb6defafe4
+patch-index-size = 945810 531104
+build-name = release_30137993_cod26_season1_5_signed_bnet_r_ship_rel
+build-product = auks
+build-type = Release
+client-version = containerless
+feature-placeholder = true
+
