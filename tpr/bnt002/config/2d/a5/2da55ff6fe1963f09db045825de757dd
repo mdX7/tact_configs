@@ -1,0 +1,24 @@
+# Build Configuration
+
+root = 4dc335a61196180907bc325d26a13ca3
+install = 83ea0b3445b3c1430a850b9127878299 b0a37554620e03cb97f7e3456c19f680
+install-size = 43461 42400
+download = 256a6b9043e498ac5a568a71b913e268 b8034cc982f8bb672485c8ea4c6d71cd
+download-size = 7104 6527
+size = 1b01e23173305f4c1529261b241eaf45 297eebafd63a340d38daa1502e5abd54
+size-size = 4543 4013
+encoding = d5f1d02590a32b20935d5ab71173eceb b167194373b4a437f1d604b633804724
+encoding-size = 20781 20961
+patch-index = 7f0fbac9780a427a3ab30085004a30a2 927b3c40058966eab31d78b671ec86ce
+patch-index-size = 22883 8500
+patch = 91f7ff0e3ebda819e3d37b092ad53077
+patch-size = 12985
+build-num = 18074
+build-name = 18074_release_2.54.0
+build-branch = release_2.54.0
+build-attributes = public
+build-product = Phoenix
+build-uid = bna
+build-critical-patch-seqn = 24
+feature-placeholder = true
+
