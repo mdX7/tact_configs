@@ -1,0 +1,21 @@
+# Build Configuration
+
+root = 59d4a0ded94d05192180d46140db4a5b
+install = 725046d5e5896074b8ba9adf7add9e19 630c6648581ae6a0c81d1dbc1df4cfa7
+install-size = 5090 4656
+download = a64f0e19036e6c6f1da84eddf3b201b1 a5a33b16c188511c8bfd73b85de8301c
+download-size = 166751 141294
+size = fe0b2ebd9d17ff9e46b8b0665ed600c7 9bf2922e028e382ada2b9e2bca160591
+size-size = 109416 93365
+encoding = 0a7b9078285b44eb59a8333e6c4d1bb1 33fa4f83eaf282a31859452cba2d4ccb
+encoding-size = 412959 413123
+patch-index = b170a429ddffe4a621854f47f1d6cd3c 583e069aa0a29df523ec0e12dacf6884
+patch-index-size = 11039 4484
+build-name = bo5_TU35_27007542B_signed_r_ship_r1
+build-product = zeus
+feature-placeholder = true
+vfs-root = 49b0ac2ca58c543d9fad90de0a807fd5 f0f442fcb2da4826623d19cb4e3d5b62
+vfs-root-size = 403675 266705
+vfs-1 = 49b0ac2ca58c543d9fad90de0a807fd5 f0f442fcb2da4826623d19cb4e3d5b62
+vfs-1-size = 403675 266705
+
