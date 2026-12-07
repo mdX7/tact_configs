@@ -1,0 +1,22 @@
+# Build Configuration
+
+root = 71b51553642408fcdf3df77f96c1b6b4
+install = 49e97919eaca1ce9036534ec15e9bc94 a01d815ffe19de0e1f3e053b455c00e5
+install-size = 182 173
+download = a5a8c0cbc758f1a073ca0ad3529ad698 02658b4071d7d8ad979177286c7c17d0
+download-size = 44262695 38989200
+size = 6b4c22185210fddb14eeca709df1b6cb ed1a6f3ec2e48f476d20059ec794f39a
+size-size = 28328199 25464493
+encoding = 0945bd49871ea364eedeabf1ac0ff8f1 11e004c8234452a66ed796655b50e41d
+encoding-size = 114302084 113383907
+patch-index = 40b2eedc27251399d634ee72c53c0831 b6aca9a6f7b0eed9eeb6b959169c2443
+patch-index-size = 12447729 8350844
+patch = 81117339991f034cd2fe691e90fd5453
+patch-size = 5656995
+build-name = prometheus-2_26_0_0-155905-BGDL
+build-number = 155905
+build-branch = 2_26_0_0
+build-product = Prometheus
+build-uid = pro
+feature-placeholder = true
+
