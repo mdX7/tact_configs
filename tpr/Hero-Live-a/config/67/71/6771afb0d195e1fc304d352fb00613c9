@@ -1,0 +1,28 @@
+# Build Configuration
+
+root = 38e51a5494abb1b49d61d36343cf9ec3
+install = f307e930820da05e6c30d77f34eaba30 cfdd7ea79699d20e295d2f2341ac5ec4
+install-size = 55581 53886
+download = 7db38ec2ef824f421163eaf3c89339db 8b463f773f9bbf75f5488c35435a818d
+download-size = 26009149 22928437
+size = 0e4586d9a77130ecb56f8c0f1aa7e43f 3e2ee991644c8cb3638f989b184485cd
+size-size = 16645922 14718738
+encoding = dccf6569996582998d9da33c668d98fe e3590b129e2f8039d932bbe13be798bc
+encoding-size = 92622371 92552746
+patch-index = 730fac670625df8b6e48ea8165f39258 445ea308fbabfadede65e9d82ffadc68
+patch-index-size = 2265 977
+patch = f5be23269cbb1300e94cae8f49a30745
+patch-size = 1036
+build-name = B98858
+build-t1-manifest-version = 2
+build-base-content-release-manifest-file-id = BaseContentReleaseManifest.xml
+build-base-content-release-manifest-hash = 1d753650716b7dff944804894367647e
+build-content-release-manifest-file-id = ContentReleaseManifest.xml
+build-content-release-manifest-hash = b05c1e779ebc0dc85409c124f988bf92
+build-release-name = Heroes.57
+build-uid = hero
+build-product = Hero
+build-fixed-hash = e79cb4ec9d6059320f1f611c2383d575
+build-replay-hash = 417671b923a5ca0bad0f5bec63c2a68e
+feature-placeholder = true
+
