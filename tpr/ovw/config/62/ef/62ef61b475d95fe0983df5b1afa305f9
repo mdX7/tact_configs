@@ -1,0 +1,16 @@
+# Build Configuration
+
+root = d7af38a1e22d72a03dad9987a4b1b960
+install = c0f1c98720d1aa213c08688e09b6d63c 7156b6d26ed3794e291343a773b5c1cb
+install-size = 4953 5012
+download = d076574aabaafc6e13ba6aab0129aa9b 429d40b5883685c4ecf9bd8efeb1c7a9
+download-size = 2232 2316
+size = 3a3cc73a5b94f272d5383960508537a9 f41e6d29c6453c2972a8b52c600f1391
+size-size = 1336 1420
+encoding = 9db60b191c0029044ee35b0c6a300e7e 976735cd4b1370def49ea8edd0d33a93
+encoding-size = 8387 8556
+build-name = dummy-prott
+build-product = prott
+build-type = Standard
+feature-placeholder = true
+
