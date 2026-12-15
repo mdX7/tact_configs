@@ -1,0 +1,13 @@
+# CDN Configuration
+
+archives = 0b0c9d66fb11638a5acb08e86162875e d1a284b0975d5c0e4576326c138f456a
+archives-index-size = 41228 4148
+archive-group = b7952252ea3a8bcb8a9c2a6d1a78f582
+patch-archives = 87dc008f24cb1775666dcfb43489230b
+patch-archives-index-size = 4148
+patch-archive-group = 2faded7aae20a2edee7b640b402ff89b
+file-index = 2bde571b8b044f0cb3b27809a998bae6
+file-index-size = 4148
+patch-file-index = 0ed24733b343aedfbbdff2a6add7c7de
+patch-file-index-size = 4148
+

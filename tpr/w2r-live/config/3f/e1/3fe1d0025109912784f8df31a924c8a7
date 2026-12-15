@@ -1,0 +1,29 @@
+# Build Configuration
+
+root = cd6fb26bf2d80384816254f5f3697cb9
+install = c08212cb6a623f81e5383f29d16818a1 ef9e9bef173027b5f97983cb82e733df
+install-size = 107474 103998
+download = 631dd707f940841ae6d2e7fda8945c4c 966e272035eb2226b9765e4cea27110a
+download-size = 42797 39526
+size = c6acc20f06556f4180deff4c6ed647d3 84defe77e6c718760a568b3d04e91ac2
+size-size = 26718 23447
+encoding = 80fae22435a81513307748e34526860d c534a76abb12fe6e62ececd0cad4f042
+encoding-size = 115738 115905
+patch-index = dbcc60b58d26ad089ba51c62f7105bf2 5ac7fec4c0e9c63a9fde2f5c9192fd7d
+patch-index-size = 6291 2568
+patch = 8255663ac6b5e785065e893ccc12c507
+patch-size = 2735
+build-name = 1.0.2.3117-retail
+build-uid = w2r
+build-product = War2
+build-comments = RC 2 - Age Verfication
+build-status = 0
+build-playbuild-installer = ngdptool_casc2
+build-source-revision = df9521a526706be20a826aad9846b959c8571de1
+build-source-branch = master
+feature-placeholder = true
+vfs-root = e9bf00f6e6633867601f7a0acc22e68d 79e8edad96c075142f2e2c411717f8b6
+vfs-root-size = 118699 83528
+vfs-1 = e9bf00f6e6633867601f7a0acc22e68d 79e8edad96c075142f2e2c411717f8b6
+vfs-1-size = 118699 83528
+
