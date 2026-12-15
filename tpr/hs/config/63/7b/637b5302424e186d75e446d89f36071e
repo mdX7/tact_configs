@@ -1,0 +1,22 @@
+# Build Configuration
+
+root = f1cce649c2a9a48953aaeef46ab2c1c1
+install = 2268b2775083501a1c8e52b70eec7e22 cacdeb01d11df67dab5f72be9d6ca8cf
+install-size = 4199911 3715366
+download = dd6284d6a57bc1f716db8837c506bf6e f8adfb351583e2faa3eb66d368822c65
+download-size = 1502281 1028406
+size = d48ccf23ed4aa2c52f04cdd08ddba808 fb4cf6b988bd6115d50b1e80e6cd1e3e
+size-size = 1083245 669061
+encoding = 00ba4397790e477dff4d0d270dec813e db894bb5dbf98bb02cc81ce2f6a331b5
+encoding-size = 2980597 2980755
+patch-index = ed7d239309e4f6ef32b23fd1db726c6b 47be98c48a0954a988476b83a19be798
+patch-index-size = 411928 385133
+patch = b3eb813c803c30969e10ec115786e150
+patch-size = 440141
+build-name = 260747_37.2.2
+build-product = Hearthstone
+build-uid = hsb
+build-token = 036e94e4-0cb3-7a93-5a05-ce42a6039c30
+client-version = 3.12.4
+feature-placeholder = true
+
