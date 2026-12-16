@@ -1,0 +1,23 @@
+# Build Configuration
+
+root = 73bfabf23b537bd2bbe37a47a6e3ce9a
+install = d163fcde6544e44d5d4e3e5e4e5c82d3 8fce9e0d98a24472fb8cdb33620e5241
+install-size = 4050 4113
+download = 26a6e31f5ad7330f416e68aa2b9f3e1f 9385cf0841e85297cca8ec20c3593a8f
+download-size = 911 1003
+size = 9b7ed0189950839e14defd51b3cda66e 2b81f043d0ffe9df373cc391678158cc
+size-size = 564 658
+encoding = 2b7e32b42c6622610eb07e89964ab2b5 afd92f011ea5e60fcb94e63655ef9fee
+encoding-size = 8390 8562
+patch-index = da0fec0bb315dc805e5cdc760458b1b3 c5917d0baf56c78c16eea754d19bdf9d
+patch-index-size = 3119 1281
+patch = 94460ec735a349ef86b8a3896956a3eb
+patch-size = 1289
+build-num = 9922
+build-name = 9922_release_2.42.2
+build-branch = release_2.42.2
+build-attributes = retail
+build-product = Agent
+build-uid = agent
+feature-placeholder = true
+
