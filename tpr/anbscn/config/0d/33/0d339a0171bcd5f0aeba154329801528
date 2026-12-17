@@ -1,0 +1,20 @@
+# Build Configuration
+
+root = bcb8609368536415bde37981a3ac933d
+install = 217645e7a1772c01f1d6686fb1009bf3 7bdd15081a74674bbc3303c830b9c83e
+install-size = 130057 129876
+download = ebdee5336a4f44ec866dfaa2b974b33f 91a4e0941f6e7656b0b418a155354392
+download-size = 44823 44667
+size = 7954685f5980d7e3b2a48f5bd8832ddb 51bef28638f08b73975f4ba75a2ece57
+size-size = 26602 26446
+encoding = 15c1309b917da3e5dc36e4eeca2fc6e9 deae8f02dcee123fecb5ebce1454970a
+encoding-size = 132237 132414
+patch-index = cd6888df9f8f70fa87d2d5184b1302ca 8a15eeb9322ec625f30da730d10d2b43
+patch-index-size = 16404 13183
+patch = 7391070fd9ff6df3230bcae19c297fc6
+patch-size = 17905
+build-name = 4055995_521_prod_cn
+build-product = anbscn
+client-version = containerless
+feature-placeholder = true
+
