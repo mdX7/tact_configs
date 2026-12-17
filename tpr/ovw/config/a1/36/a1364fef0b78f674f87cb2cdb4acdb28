@@ -1,0 +1,22 @@
+# Build Configuration
+
+root = 1f755ad412d3e33219a5c50e46811b2d
+install = fde2734560da7f847391555a10afcd14 ac654cf508e41c7598b19275b4e423f1
+install-size = 20607 19708
+download = 5646ae08e81d95c7551980e9b4768a29 06483fc16bccc3296466690214bc414f
+download-size = 43700683 38873552
+size = 71084117420a69c6a932d5f82ae4829a 6065de3c9e22180de9c9bb799fa9a4cd
+size-size = 27809594 25377690
+encoding = 742a60c98adcaf247b50fa57a7956b3b 97c2fc25f112f84431930a60b21dce02
+encoding-size = 113996373 113078408
+patch-index = 4b360154a7ec007b8a60e02ae2b2be8d 15c662126fa7b159d8b36f2d97e77922
+patch-index-size = 6920275 5427796
+patch = 510a7ea7a2b801b517520b771547ed56
+patch-size = 3705907
+build-name = prometheus-2_26_0_1-156318-KR-NGSX-BNET
+build-number = 156318
+build-branch = 2_26_0_1
+build-product = Prometheus
+build-uid = pro
+feature-placeholder = true
+
