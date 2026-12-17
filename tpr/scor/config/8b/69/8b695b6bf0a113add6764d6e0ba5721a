@@ -1,0 +1,16 @@
+# Build Configuration
+
+client-version = 9.99.99
+root = 00000000000000000000000000000000
+no-frame-encoding = true
+install = 5a1d62a08b00ad634f16146bca57cb49 2ff50e575bb7a803e1e4ac227d534356
+install-size = 39 81
+download = 88ec4523c46f084c51dc6e10e5492a7c 05a6f754f4eb643540882b87a31fb592
+download-size = 5065145 3903652
+encoding = f104e4bf837d6d023f12e16ff24481d4 8070e5ade068f078cffcaefcfa8b8661
+encoding-size = 13923831 13924026
+size = c75366406092699bf0741b1f16316292 b6cea7e4c6161e941abe2aa190cfd8ac
+size-size = 2941117 2318351
+build-file-db = 0927c0132c24a9ffd40c9dc56f40b3de 31a5ea849396213bfaaab36e1f9e98d1
+build-file-db-size = 143360 55611
+feature-placeholder-feature = true
