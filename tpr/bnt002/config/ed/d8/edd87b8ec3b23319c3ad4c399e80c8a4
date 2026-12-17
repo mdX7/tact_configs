@@ -1,0 +1,24 @@
+# Build Configuration
+
+root = 8ca5ba2418e9f313d5a56e4fc5a52d66
+install = 2f8f8842483ab2fdd75c7c815950279c d43ee9cb3747ee874170279a9bec4266
+install-size = 43461 42400
+download = f26d1d10e0312b34f1a424de18074eb1 a45bba8b459c0ac5bbcc775b700c6d9e
+download-size = 7104 6527
+size = 2697509926eb9cd46ba799fe2a3aa316 26b03316b305dc25ee127408eb1eaf0c
+size-size = 4543 4013
+encoding = 54347cfcf932d91ee9599a913262fd5f e34946516be7b3209bb489c0e3474512
+encoding-size = 20781 20961
+patch-index = 7fe6542f6f861aedc4f064d33b7e7ece 5edd57bac6e7fade5467783e3f54c5aa
+patch-index-size = 21419 7778
+patch = bc00d54a0013dad9192ba95680ac0244
+patch-size = 12217
+build-num = 18141
+build-name = 18141_release_2.54.2
+build-branch = release_2.54.2
+build-attributes = public
+build-product = Phoenix
+build-uid = bna
+build-critical-patch-seqn = 24
+feature-placeholder = true
+
