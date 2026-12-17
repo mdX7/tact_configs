@@ -1,0 +1,12 @@
+# Build Configuration
+
+root = 89c878d508a5691aa1731a6700e0c366
+build-version = 30
+build-name = 89c878d508a5691aa1731a6700e0c366-5326
+build-num = 5326
+build-branch = main
+build-product = Catalogs
+build-uid = catalogs
+build-signature-file = 47608920a8286b5d43348ac76e9abd71
+feature-placeholder = true
+
