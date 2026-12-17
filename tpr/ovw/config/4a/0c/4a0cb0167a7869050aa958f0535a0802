@@ -1,0 +1,18 @@
+# Build Configuration
+
+root = 80f32ed17b68b9f9d30fdd62d907862d
+install = 8e543f2d1548625e424c44e4bc4c0c78 192d575c93c78aa759fc216445befd9f
+install-size = 4850 4596
+download = 499187a55766d9d96e5553b004892010 8c123214ffa2e6602483f13118f7da90
+download-size = 44269717 38995670
+size = 56977bb8cc906b02ca69e9fe94be3606 2cfbff7cc6861dd7117b5431e8d1538b
+size-size = 28332692 25468938
+encoding = 27d0387ab2075b417745e429ac4356e7 ef214dc134d4b15015fb9aa8b8419902
+encoding-size = 114323373 113404692
+build-name = prometheus-2_26_0_1-156350
+build-number = 156350
+build-branch = 2_26_0_1
+build-product = Prometheus
+build-uid = prott
+feature-placeholder = true
+
