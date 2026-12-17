@@ -1,0 +1,22 @@
+# Build Configuration
+
+root = 85f091f53cc1242fdd19834e072028e0
+install = 08bbe58eb00b2032c37d740cc1b6cf58 2f342339016217439850e32950b935a1
+install-size = 4526 4328
+download = 109bbe5542b9df969e4e0040ee90684c b2b3a7fdeefb7cd77743a771fc04cc66
+download-size = 43792137 38954384
+size = 3eb8063b823e2926133a60a86e065436 f8a8623fcc284c004ea8fc36280522ec
+size-size = 27867793 25428943
+encoding = a4d60084e9ff31548b2d8e5dc44a6bc6 195f6abcbb39c2f7fe64db41b699468d
+encoding-size = 114232245 113317131
+patch-index = 67c0894185e4aae78944b89e80a9257e 82ba907537e86a02dc4bc7d4ecccb4a3
+patch-index-size = 7131213 5609689
+patch = cae9dd31b24c1279f21ec996c61fd548
+patch-size = 3815291
+build-name = prometheus-2_26_0_1-156318-CN-NEAC
+build-number = 156318
+build-branch = 2_26_0_1
+build-product = Prometheus
+build-uid = pro
+feature-placeholder = true
+
